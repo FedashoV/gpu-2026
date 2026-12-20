@@ -755,6 +755,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|tsarkov_klim|0.1795|7|
 |3823B1PE2|romanov_rodion|0.1799|13|
 |3823B1PE1|golovanov_daniil|0.1801|10|
+|3823B1FI1|shelenkova_mariya|0.1801|6|
 |3823B1PE2|badanov_alexandr|0.1817|22|
 |3823B1PE4|klimovich_viktor|0.1817|21|
 |3823B1PE4|safronov_maksim|0.1821|10|
@@ -783,7 +784,6 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|paramonov_leonid|0.2709|12|
 |3823B1PE4|sinev_timur|0.2852|14|
 |**REF**|**REF**|**0.5864**|**-**|
-|3823B1FI1|shelenkova_mariya|BUILD FAILED|-|
 
 ## 4_block_gemm_cuda (4096 elements)
 |Group|Name|Result|Rank|
@@ -1399,11 +1399,11 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI1|dorofeev_ivan|**8/8**|**501**|
 |3823B1FI1|kosolapov_vitaliy|**8/8**|**454**|
 |3823B1FI1|krykov_egor|**8/8**|**476**|
-|3823B1FI1|shelenkova_mariya|7/8|405|
+|3823B1FI1|shelenkova_mariya|**8/8**|**459**|
 |3823B1FI1|shvetsova_kseniya|**8/8**|**450**|
 |3823B1FI1|zenin_anton|**8/8**|**492**|
 
-Passed: 5
+Passed: 6
 
 ## 3823B1FI2
 |Group|Name|Passed|Score|
@@ -1552,7 +1552,7 @@ Passed: 27
 
 Passed: 25
 
-**Total Passed: 111**
+**Total Passed: 112**
 
 ---
 *Maximum Score: 512 (64 per task)*
