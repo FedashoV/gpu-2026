@@ -1285,6 +1285,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI1|zenin_anton|0.2050|1|
 |3823B1PE2|yakimov_ilya|0.2063|18|
 |3823B1PE3|rastvorov_kirill|0.2091|5|
+|3823B1PE1|krapivin_aleksandr|0.2095|23|
 |3823B1PE4|karpich_ivan|0.2102|5|
 |3823B1FI2|volkov_aleksei|0.2106|5|
 |3823B1PE4|sokolov_kirill|0.2331|25|
@@ -1418,32 +1419,32 @@ Passed: 1
 ## 3823B1PE1
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE1|chernov_timur|**8/8**|**271**|
-|3823B1PE1|gaivoronskiy_maxim|**8/8**|**322**|
-|3823B1PE1|golovanov_daniil|**8/8**|**319**|
-|3823B1PE1|ivanova_polina|**8/8**|**349**|
-|3823B1PE1|kondrashova_victoria|**8/8**|**307**|
-|3823B1PE1|krapivin_aleksandr|7/8|267|
+|3823B1PE1|chernov_timur|**8/8**|**270**|
+|3823B1PE1|gaivoronskiy_maxim|**8/8**|**321**|
+|3823B1PE1|golovanov_daniil|**8/8**|**318**|
+|3823B1PE1|ivanova_polina|**8/8**|**348**|
+|3823B1PE1|kondrashova_victoria|**8/8**|**306**|
+|3823B1PE1|krapivin_aleksandr|**8/8**|**307**|
 |3823B1PE1|kulikov_denis|**8/8**|**285**|
-|3823B1PE1|lazareva_ann|**8/8**|**307**|
-|3823B1PE1|likhanov_matvey|**8/8**|**251**|
+|3823B1PE1|lazareva_ann|**8/8**|**306**|
+|3823B1PE1|likhanov_matvey|**8/8**|**250**|
 |3823B1PE1|makoveeva_sofia|7/8|283|
-|3823B1PE1|melnik_ivan|**8/8**|**352**|
-|3823B1PE1|morozov_nikita|**8/8**|**306**|
-|3823B1PE1|nalitov_denis|**8/8**|**284**|
-|3823B1PE1|otcheskov_semyon|**8/8**|**419**|
-|3823B1PE1|perepelkin_iaroslav|**8/8**|**419**|
-|3823B1PE1|popova_elizaveta|**8/8**|**278**|
-|3823B1PE1|redkina_alina|**8/8**|**414**|
-|3823B1PE1|rusakova_aleksandra|**8/8**|**415**|
+|3823B1PE1|melnik_ivan|**8/8**|**351**|
+|3823B1PE1|morozov_nikita|**8/8**|**305**|
+|3823B1PE1|nalitov_denis|**8/8**|**283**|
+|3823B1PE1|otcheskov_semyon|**8/8**|**418**|
+|3823B1PE1|perepelkin_iaroslav|**8/8**|**418**|
+|3823B1PE1|popova_elizaveta|**8/8**|**277**|
+|3823B1PE1|redkina_alina|**8/8**|**413**|
+|3823B1PE1|rusakova_aleksandra|**8/8**|**414**|
 |3823B1PE1|sabirov_saveliy|**8/8**|**356**|
-|3823B1PE1|shilin_nikita|**8/8**|**398**|
-|3823B1PE1|shkryleva_svetlana|**8/8**|**252**|
-|3823B1PE1|tabalaev_anton|**8/8**|**356**|
-|3823B1PE1|tsibareva_ekaterina|**8/8**|**314**|
-|3823B1PE1|zhurin_ivan|**8/8**|**310**|
+|3823B1PE1|shilin_nikita|**8/8**|**397**|
+|3823B1PE1|shkryleva_svetlana|**8/8**|**251**|
+|3823B1PE1|tabalaev_anton|**8/8**|**355**|
+|3823B1PE1|tsibareva_ekaterina|**8/8**|**313**|
+|3823B1PE1|zhurin_ivan|**8/8**|**309**|
 
-Passed: 22
+Passed: 23
 
 ## 3823B1PE2
 |Group|Name|Passed|Score|
@@ -1540,7 +1541,7 @@ Passed: 26
 
 Passed: 25
 
-**Total Passed: 106**
+**Total Passed: 107**
 
 ---
 *Maximum Score: 512 (64 per task)*
