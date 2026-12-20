@@ -1226,6 +1226,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|ermakov_alexei|0.1690|4|
 |3823B1FI1|kosolapov_vitaliy|0.1690|4|
 |3823B1PE4|nazyrov_anvar|0.1690|18|
+|3823B1PE2|badanov_alexandr|0.1700|21|
 |3823B1FI2|smyshlaev_aleksandr|0.1720|7|
 |3823B1PE4|kaur_alexander|0.1720|15|
 |3823B1PE2|klimenko_vladislav|0.1730|1|
@@ -1262,7 +1263,6 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE1|shkryleva_svetlana|0.4370|18|
 |3823B1FI2|sannikov_ivan|0.4570|3|
 |3823B1PE2|tsyplakov_kirill|RUN FAILED|-|
-|3823B1PE2|badanov_alexandr|RUN FAILED|-|
 
 ## 8_gelu_ocl (134217728 elements)
 |Group|Name|Result|Rank|
@@ -1453,28 +1453,28 @@ Passed: 23
 |-----|----|------|-----|
 |3823B1PE2|akhmetov_daniil|**8/8**|**411**|
 |3823B1PE2|alekseev_artemi|**8/8**|**286**|
-|3823B1PE2|badanov_alexandr|7/8|190|
-|3823B1PE2|klimenko_vladislav|**8/8**|**391**|
+|3823B1PE2|badanov_alexandr|**8/8**|**221**|
+|3823B1PE2|klimenko_vladislav|**8/8**|**390**|
 |3823B1PE2|klimov_mikhail|**8/8**|**350**|
 |3823B1PE2|kolotukhin_alexander|**8/8**|**396**|
 |3823B1PE2|kotelnikova_anastasia|**8/8**|**378**|
-|3823B1PE2|olesnitskiy_vladimir|**8/8**|**347**|
+|3823B1PE2|olesnitskiy_vladimir|**8/8**|**346**|
 |3823B1PE2|ovchinnikov_matvey|**8/8**|**397**|
 |3823B1PE2|posternak_alexey|**8/8**|**370**|
-|3823B1PE2|romanov_rodion|**8/8**|**280**|
+|3823B1PE2|romanov_rodion|**8/8**|**279**|
 |3823B1PE2|shakirova_esenia|**8/8**|**296**|
-|3823B1PE2|sinev_artem|**8/8**|**383**|
+|3823B1PE2|sinev_artem|**8/8**|**382**|
 |3823B1PE2|tsyplakov_kirill|7/8|286|
 |3823B1PE2|vasiliev_mikhail|**8/8**|**432**|
 |3823B1PE2|viderman_aleksandra|**8/8**|**443**|
-|3823B1PE2|vlasova_arina|**8/8**|**215**|
+|3823B1PE2|vlasova_arina|**8/8**|**214**|
 |3823B1PE2|yakimov_ilya|**8/8**|**302**|
 |3823B1PE2|yushkova_polina|**8/8**|**289**|
-|3823B1PE2|zorin_danila_artemovich|**8/8**|**362**|
+|3823B1PE2|zorin_danila_artemovich|**8/8**|**361**|
 |3823B1PE2|zyazeva_svetlana|**8/8**|**324**|
-|3823B1PE2|zyuzin_nikita|**8/8**|**394**|
+|3823B1PE2|zyuzin_nikita|**8/8**|**393**|
 
-Passed: 20
+Passed: 21
 
 ## 3823B1PE3
 |Group|Name|Passed|Score|
@@ -1543,7 +1543,7 @@ Passed: 27
 
 Passed: 25
 
-**Total Passed: 109**
+**Total Passed: 110**
 
 ---
 *Maximum Score: 512 (64 per task)*
