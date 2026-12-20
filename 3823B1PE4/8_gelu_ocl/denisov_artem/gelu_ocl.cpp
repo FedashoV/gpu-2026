@@ -22,7 +22,9 @@ __kernel void gelu4(__global const float4* in, __global float4* out,
     if (i < n4) {
         float4 x = in[i];
         float4 t = x * (k0 + k1 * x * x);
-        out[i] = native_divide(x, 1.0f + native_exp(t));
+        float4 exponent = fmin(t, (float4)(80.0f));
+        float4 y = native_divide(x, 1.0f + native_exp(exponent));
+        out[i] = select(y, (float4)(0.0f), t > (float4)(80.0f));
     }
 }
 
@@ -33,7 +35,12 @@ __kernel void gelu1(__global const float* in, __global float* out,
     uint i = start + get_global_id(0);
     if (i < n) {
         float x = in[i];
-        out[i] = x / (1.0f + exp(x * (k0 + k1 * x * x)));
+        float t = x * (k0 + k1 * x * x);
+        if (t > 80.0f) {
+            out[i] = 0.0f;
+        } else {
+            out[i] = native_divide(x, 1.0f + native_exp(t));
+        }
     }
 }
 )CLC";
