@@ -261,7 +261,7 @@ def layernorm_pycuda(input, gamma, beta, row_size, eps=1e-5):
 
     if row_size <= _MAKS_CHISEL_SHARED:
         shared_bayt = (row_size + 32) * 4
-        _YADRO_S_CASH(
+        _YADRO_S_KASH(
             dannye_ustroystvo,
             gamma_ustroystvo,
             beta_ustroystvo,
@@ -272,7 +272,7 @@ def layernorm_pycuda(input, gamma, beta, row_size, eps=1e-5):
             shared=shared_bayt,
         )
     else:
-        _YADRO_BEZ_CASH(
+        _YADRO_BEZ_KASHA(
             dannye_ustroystvo,
             gamma_ustroystvo,
             beta_ustroystvo,
